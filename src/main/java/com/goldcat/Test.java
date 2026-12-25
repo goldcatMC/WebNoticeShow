@@ -98,8 +98,6 @@ public class Test extends JFrame {
     }
 
     // ==================== JavaFX 初始化 ====================
-
-    @SuppressWarnings({"deprecation", "removal"})
     private void initFX() {
         WebView webView = new WebView();
         WebEngine webEngine = webView.getEngine();
@@ -108,7 +106,7 @@ public class Test extends JFrame {
         webEngine.getLoadWorker().stateProperty().addListener((obs, oldS, newS) -> {
             if (newS == Worker.State.SUCCEEDED) {
                 reloadRetry = 0;
-                log("页面加载成功：" + webEngine.getLocation());
+                Logger.info("页面加载成功：" + webEngine.getLocation());
                 JSObject window = (JSObject) webEngine.executeScript("window");
                 window.setMember("javaBridge", new JavaBridge());
                 webEngine.executeScript(buildCheckFunction());
@@ -119,18 +117,18 @@ public class Test extends JFrame {
                 } catch (Exception e) {
                     selfTest = "executeScript异常: " + e.getMessage();
                 }
-                log("检测函数注入完成，typeof __kwCheck = " + selfTest);
+                Logger.info("检测函数注入完成，typeof __kwCheck = " + selfTest);
             } else if (newS == Worker.State.FAILED) {
                 if (reloadRetry < MAX_RELOAD_RETRY) {
                     reloadRetry++;
-                    log("页面加载失败，" + RELOAD_DELAY_MS + "ms 后重试（第 " + reloadRetry + " 次）");
+                   Logger.warn("页面加载失败，" + RELOAD_DELAY_MS + "ms 后重试（第 " + reloadRetry + " 次）");
                     Timer t = new Timer(RELOAD_DELAY_MS, e -> Platform.runLater(() -> {
                         try { engineRef[0].reload(); } catch (Exception ignore) {}
                     }));
                     t.setRepeats(false);
                     t.start();
                 } else {
-                    log("连续加载失败超过 " + MAX_RELOAD_RETRY + " 次，请检查网络");
+                    Logger.error("连续加载失败超过 " + MAX_RELOAD_RETRY + " 次，请检查网络");
                 }
             }
         });
@@ -174,22 +172,11 @@ public class Test extends JFrame {
 
                 long n = pollCount.incrementAndGet();
 
-                // 诊断模式：每 20 轮（约 10 秒）打印一次状态 + 可见文本长度
-                if (DEBUG && n % 20 == 1) {
-                    long textLen = -1;
-                    try {
-                        Object len = engine.executeScript(
-                                "document.body ? document.body.innerText.length : -1");
-                        textLen = Long.parseLong(String.valueOf(len));
-                    } catch (Exception ignore) {}
-                    log("[诊断] 第" + n + "轮 result=" + result + " 可见文本长度=" + textLen);
-                }
-
                 if ("noinject".equals(result)) return;
 
                 boolean hit = "true".equals(result);
                 if (hit && keywordActive.compareAndSet(false, true)) {
-                    log("OK:「" + keyword + "」");
+                    Logger.info("OK:「" + keyword + "」");
                     SwingUtilities.invokeLater(this::restoreWindow);
                 } else if (!hit) {
                     keywordActive.set(false);
@@ -223,10 +210,6 @@ public class Test extends JFrame {
         t.start();
     }
 
-
-
-    //==================== 生命周期 ====================
-
     @Override
     public void dispose() {
         disposed = true;
@@ -237,7 +220,7 @@ public class Test extends JFrame {
     public static void main(String[] args) {
         final String keyword  = readYml.word;
         final String targetUrl = readYml.webUrl;
-        log("==== 启动 · 关键字=「" + keyword + "」· 页面=" + targetUrl + " · 诊断模式=" + DEBUG + " ====");
+        Logger.info("==== 启动 · 关键字=「" + keyword + "」· 页面=" + "{" + targetUrl + "}" +" ====");
 
         try {
             Platform.startup(() -> {});
