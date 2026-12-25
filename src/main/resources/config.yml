@@ -1,0 +1,7 @@
+ServerConfig:
+  WebConfig:
+    WebUrl: "https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF"
+  DebugMode:
+    debug: true
+  KeyWord:
+    word: "自动关闭"

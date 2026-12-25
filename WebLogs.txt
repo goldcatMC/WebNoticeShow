@@ -1,0 +1,104 @@
+[15:06:01.008] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[15:06:03.434] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[15:06:03.437] 检测函数注入完成，typeof __kwCheck = function
+[15:06:51.211] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[15:06:53.666] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[15:06:53.669] 检测函数注入完成，typeof __kwCheck = function
+[17:31:06.641] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[17:31:09.035] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[17:31:09.037] 检测函数注入完成，typeof __kwCheck = function
+[17:34:30.200] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[17:34:32.668] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[17:34:32.671] 检测函数注入完成，typeof __kwCheck = function
+[17:37:20.178] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[17:37:22.604] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[17:37:22.606] 检测函数注入完成，typeof __kwCheck = function
+[17:38:15.181] 命中关键字：「自动关闭」，正在拉回窗口
+[17:38:19.959] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/screen?sharecode=BGPYIJJUIF
+[17:38:19.961] 检测函数注入完成，typeof __kwCheck = function
+[17:38:45.685] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[17:38:45.686] 检测函数注入完成，typeof __kwCheck = function
+[17:39:07.688] 命中关键字：「自动关闭」，正在拉回窗口
+[17:42:43.209] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[17:42:45.657] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[17:42:45.660] 检测函数注入完成，typeof __kwCheck = function
+[17:43:51.187] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[17:43:53.680] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[17:43:53.682] 检测函数注入完成，typeof __kwCheck = function
+[17:56:05.480] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[17:56:07.963] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[17:56:07.965] 检测函数注入完成，typeof __kwCheck = function
+[17:57:18.806] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[17:57:21.182] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[17:57:21.184] 检测函数注入完成，typeof __kwCheck = function
+[17:58:16.364] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[17:58:18.774] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[17:58:18.776] 检测函数注入完成，typeof __kwCheck = function
+[17:58:48.317] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[17:58:50.738] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[17:58:50.741] 检测函数注入完成，typeof __kwCheck = function
+[17:59:01.588] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[17:59:03.958] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[17:59:03.960] 检测函数注入完成，typeof __kwCheck = function
+[18:00:42.987] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[18:00:45.437] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[18:00:45.439] 检测函数注入完成，typeof __kwCheck = function
+[18:02:26.496] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[18:02:28.927] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[18:02:28.930] 检测函数注入完成，typeof __kwCheck = function
+[18:02:41.538] 命中关键字：「自动关闭」，正在拉回窗口
+[18:03:45.120] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[18:03:47.513] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[18:03:47.516] 检测函数注入完成，typeof __kwCheck = function
+[18:03:53.607] OK:「自动关闭」
+[18:22:42.638] OK:「自动关闭」
+[18:23:23.139] OK:「自动关闭」
+[18:23:51.648] OK:「自动关闭」
+[18:25:06.167] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/game?sharecode=BGPYIJJUIF
+[18:25:06.168] 检测函数注入完成，typeof __kwCheck = function
+[18:25:22.674] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[18:25:22.674] 检测函数注入完成，typeof __kwCheck = function
+[18:25:57.002] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/game?sharecode=BGPYIJJUIF
+[18:25:57.003] 检测函数注入完成，typeof __kwCheck = function
+[18:26:02.042] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[18:26:02.042] 检测函数注入完成，typeof __kwCheck = function
+[18:44:44.619] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[18:44:47.006] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[18:44:47.009] 检测函数注入完成，typeof __kwCheck = function
+[18:45:01.124] OK:「自动关闭」
+[18:49:26.129] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[18:49:28.535] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[18:49:28.537] 检测函数注入完成，typeof __kwCheck = function
+[18:49:38.160] OK:「自动关闭」
+[18:49:38.161] OK:「自动关闭」
+[18:53:19.565] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[18:53:21.913] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[18:53:21.916] 检测函数注入完成，typeof __kwCheck = function
+[18:53:25.585] OK:「自动关闭」
+[18:53:25.770] OK:「自动关闭」
+[18:53:59.330] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[18:54:01.808] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[18:54:01.810] 检测函数注入完成，typeof __kwCheck = function
+[18:54:06.645] OK:「自动关闭」
+[18:54:07.018] OK:「自动关闭」
+[18:56:22.471] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[18:56:24.954] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[18:56:24.957] 检测函数注入完成，typeof __kwCheck = function
+[18:56:31.551] OK:「自动关闭」
+[18:56:31.714] OK:「自动关闭」
+[18:57:01.857] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[18:57:04.185] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[18:57:04.188] 检测函数注入完成，typeof __kwCheck = function
+[18:57:10.149] OK:「自动关闭」
+[18:57:10.356] OK:「自动关闭」
+[18:57:21.492] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[18:57:24.004] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[18:57:24.005] 检测函数注入完成，typeof __kwCheck = function
+[18:57:27.540] OK:「自动关闭」
+[18:57:43.549] OK:「自动关闭」
+[20:49:01.902] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[20:49:07.893] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[20:49:07.899] 检测函数注入完成，typeof __kwCheck = function
+[20:49:32.163] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[20:49:34.780] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[20:49:34.782] 检测函数注入完成，typeof __kwCheck = function

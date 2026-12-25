@@ -1,0 +1,9 @@
+[14:54:59.148] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[14:55:01.543] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[14:55:01.545] 检测函数注入完成，typeof __kwCheck = function
+[14:55:23.654] ✅ 命中关键字：「自动关闭」，正在拉回窗口
+[14:55:44.650] ✅ 命中关键字：「自动关闭」，正在拉回窗口
+[14:55:52.146] ==== 启动 · 关键字=「自动关闭」· 页面=https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF · 诊断模式=false ====
+[14:55:54.410] 页面加载成功：https://ab7ca92a39a9def06.app.workbuddy.host/?sharecode=BGPYIJJUIF
+[14:55:54.422] 检测函数注入完成，typeof __kwCheck = function
+[14:56:06.137] ✅ 命中关键字：「自动关闭」，正在拉回窗口
